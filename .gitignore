@@ -1,0 +1,39 @@
+# 의존성
+node_modules
+.pnp
+.pnp.js
+yarn.lock
+package-lock.json
+pnpm-lock.yaml
+
+# 빌드 결과
+.next
+out
+build
+dist
+
+# 실행 시간 데이터
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 테스트 커버리지
+coverage
+.nyc_output
+
+# 로그
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Claude Code 에이전트 메모리 (로컬 전용)
+.claude/agent-memory/
